@@ -1,16 +1,144 @@
-# React + Vite
+# 💰 Finance Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **Finance Dashboard** built using **React, Tailwind CSS, and Recharts** to track income, expenses, and overall financial insights.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+### 📊 Dashboard Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Total Balance, Income, and Expenses cards
+* 📈 Balance Trend (Line Chart)
+* 🥧 Expense Breakdown (Pie Chart)
+* 📊 Monthly Comparison (Bar Chart)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 📋 Transactions Management
+
+* ➕ Add Transaction
+* ✏️ Edit Transaction (Modal-based)
+* ❌ Delete Transaction
+* 🔍 Search by category
+* 🎯 Filter by type (Income/Expense)
+* ↕️ Sorting (Date & Amount)
+* 📜 Scrollable table
+
+---
+
+### 👤 Role-Based Access
+
+* 👁 **Viewer Mode** → Can only view data
+* 🛠 **Admin Mode** → Can add, edit, delete transactions
+
+---
+
+### 📈 Insights
+
+* 🔥 Highest spending category
+* 💚 Lowest spending category
+* 💰 Savings rate
+* 📊 Total transactions
+* ⚖️ Balance status (Surplus / Deficit)
+* 📉 Average expense
+
+---
+
+### 🎨 UI / UX Features
+
+* 🌙 Dark Mode & ☀️ Light Mode
+* 📱 Fully Responsive Design
+* ✨ Smooth UI with hover effects
+* 🔍 Empty state handling
+
+---
+
+### 💾 Data Persistence
+
+* Uses **LocalStorage** to store transactions
+* No backend required
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** React (Vite)
+* **Styling:** Tailwind CSS
+* **Charts:** Recharts
+* **State Management:** React Hooks (useState, useMemo)
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+│── components/
+│── data/
+│── App.jsx
+│── Dashboard.jsx
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/31Krishna/finance-ui-dashboard.git
+```
+
+2. Navigate to project folder
+
+```bash
+cd finance-ui-dashboard
+```
+
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Run the project
+
+```bash
+npm run dev
+```
+
+---
+
+## 🌐 Live Demo
+
+> https://financedashboard-lovat.vercel.app/
+
+---
+
+## 📌 Future Improvements
+
+* Export transactions (CSV/JSON)
+* Backend integration (API)
+* Authentication system
+* Advanced analytics
+
+---
+
+## 🤝 Contributing
+
+Feel free to fork this repo and contribute!
+
+---
+
+## 📧 Contact
+
+* GitHub: https://github.com/31Krishna
+
+---
+
+## ⭐ If you like this project
+
+Give it a ⭐ on GitHub!
+
+---
